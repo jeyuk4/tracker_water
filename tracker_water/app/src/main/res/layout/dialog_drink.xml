@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="@drawable/bg_dialog"
+    android:layout_margin="16dp">
+
+    <!-- Judul -->
+    <TextView
+        android:id="@+id/tvDialogTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add Water Intake"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Input angka + Picker unit -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+
+        <!-- Input angka -->
+        <EditText
+            android:id="@+id/etAmount"
+            android:layout_width="100dp"
+            android:layout_height="48dp"
+            android:hint="0"
+            android:inputType="number"
+            android:gravity="center"
+            android:textSize="18sp"
+            android:background="@drawable/bg_input"
+            android:layout_marginEnd="16dp"/>
+
+        <!-- Pilih Unit (L/mL) -->
+        <NumberPicker
+            android:id="@+id/pickerUnit"
+            android:layout_width="120dp"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <!-- Tombol OK -->
+    <Button
+        android:id="@+id/btnOk"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="OK"
+        android:textAllCaps="false"
+        android:layout_marginTop="24dp"
+        android:backgroundTint="@color/teal_700"
+        android:textColor="@android:color/white"/>
+</LinearLayout>
